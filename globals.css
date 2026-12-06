@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07060f;
+  --card: #12102a;
+  --neon-blue: #3b82f6;
+  --neon-purple: #a855f7;
+  --neon-cyan: #22d3ee;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: radial-gradient(ellipse at top, #1a1040 0%, var(--bg) 60%) fixed;
+  color: #e8e8ff;
+  min-height: 100vh;
+  font-family: system-ui, "Noto Nastaliq Urdu", "Noto Sans Arabic", sans-serif;
+}
+html[dir="rtl"] body { line-height: 2; }
+
+.card3d {
+  background: linear-gradient(145deg, #181440, #0e0c24);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 18px rgba(59, 130, 246, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.btn-neon {
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+  color: white;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 10px 18px;
+  box-shadow: 0 5px 0 #2a1a6e, 0 0 18px rgba(168, 85, 247, 0.45);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.btn-neon:active { transform: translateY(3px); box-shadow: 0 2px 0 #2a1a6e, 0 0 10px rgba(168, 85, 247, 0.4); }
+.btn-neon:disabled { opacity: 0.5; pointer-events: none; }
+
+.btn-ghost {
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  color: var(--neon-cyan);
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-weight: 600;
+}
+.btn-ghost:active { background: rgba(34, 211, 238, 0.12); }
+
+.input-neon {
+  width: 100%;
+  background: #0b0a1d;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: white;
+  outline: none;
+}
+.input-neon:focus { border-color: var(--neon-cyan); box-shadow: 0 0 12px rgba(34, 211, 238, 0.4); }
+
+.neon-text {
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ring-story { background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple)); padding: 2px; border-radius: 9999px; }
+.ring-seen { background: #3a3760; padding: 2px; border-radius: 9999px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
